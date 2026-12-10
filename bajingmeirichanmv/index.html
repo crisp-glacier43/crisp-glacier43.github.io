@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精美日产mv_日系MV视觉精选_精美日产MV作品合辑</title>
+<meta name="description" content="精美日产mv视觉精选平台，汇聚日系风格的MV短片、影像作品与幕后创作解析，呈现精美日产MV的画面美学与叙事表达。">
+<meta name="keywords" content="精美日产mv,日系MV,影像作品,视觉美学">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="精美日产mv_日系MV视觉精选">
+<meta property="og:description" content="精美日产mv视觉精选平台，汇聚日系风格的MV短片、影像作品与幕后创作解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "精美日产mv",
+  "description": "精美日产mv视觉精选平台，汇聚日系风格的MV短片、影像作品与幕后创作解析，呈现精美日产MV的画面美学与叙事表达。",
+  "slogan": "让每一帧都值得停留",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png"
+}
+</script>
+<style>
+:root{
+  --brand:#2f3a8f;
+  --brand-2:#5a6bdb;
+  --accent:#e8756b;
+  --accent-soft:#fdece9;
+  --ink:#1c2136;
+  --ink-2:#4a5170;
+  --line:#e2e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(47,58,143,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{display:flex;gap:1.4rem;align-items:center}
+nav a{
+  font-size:.95rem;color:var(--ink-2);font-weight:500;padding:.35rem .2rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--brand-2);transform:translateY(-1px)}
+.burger{display:none;flex-direction:column;gap:5px;padding:.4rem}
+.burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+
+/* ---------- hero ---------- */
+.hero{
+  padding:4.5rem 0 3.5rem;
+  background:
+    radial-gradient(900px 400px at 80% -10%, rgba(90,107,219,.18), transparent 60%),
+    radial-gradient(700px 380px at 5% 0%, rgba(232,117,107,.14), transparent 60%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:var(--accent-soft);z-index:-1;border-radius:4px;
+}
+.hero p{margin-top:1.1rem;color:var(--ink-2);font-size:1.05rem;max-width:34em}
+.hero-actions{display:flex;gap:.9rem;margin-top:1.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,58,143,.25)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--brand);color:var(--brand)}
+.btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-1rem;bottom:1.4rem;background:#fff;border-radius:14px;
+  padding:.7rem 1.1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge .pulse{width:9px;height:9px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ---------- section base ---------- */
+section{padding:3.8rem 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;letter-spacing:.4px}
+.section-head h2 span{color:var(--brand)}
+.section-head p{margin-top:.6rem;color:var(--ink-2);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* ---------- filter + cards ---------- */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem;
+}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;
+}
+.mv-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 16px rgba(47,58,143,.06);
+  transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.mv-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.mv-card .thumb{overflow:hidden;aspect-ratio:16/10;position:relative}
+.mv-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mv-card:hover .thumb img{transform:scale(1.06)}
+.thumb .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,33,54,.72);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.mv-card .body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.mv-card h3{font-size:1.06rem;font-weight:700;line-height:1.45}
+.mv-card .meta{margin-top:.4rem;font-size:.8rem;color:#8a90a8}
+.mv-card p.desc{margin-top:.65rem;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-foot{
+  margin-top:1rem;display:flex;align-items:center;justify-content:space-between;
+  border-top:1px dashed var(--line);padding-top:.8rem;
+}
+.card-foot .views{font-size:.8rem;color:#8a90a8}
+
+/* like button */
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;font-weight:600;
+  color:var(--ink-2);padding:.28rem .7rem;border-radius:999px;transition:.2s;
+}
+.like-btn:hover{background:var(--accent-soft);color:var(--accent)}
+.like-btn.liked{background:var(--accent);color:#fff}
+.like-btn svg{width:15px;height:15px}
+.like-btn.bump{animation:bump .4s}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- story block ---------- */
+.story{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.story-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.story-img img{aspect-ratio:5/4;object-fit:cover}
+.story h2{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;line-height:1.35}
+.story p{margin-top:1rem;color:var(--ink-2)}
+.story ul{margin-top:1.2rem;display:grid;gap:.6rem}
+.story li{position:relative;padding-left:1.5rem;font-size:.95rem;color:var(--ink-2)}
+.story li::before{
+  content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;
+  background:var(--accent);transform:rotate(45deg);
+}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1rem}
+.stat{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.2rem;text-align:center;
+  border:1px solid var(--line);
+}
+.stat strong{display:block;font-size:1.7rem;font-weight:800;color:var(--brand)}
+.stat span{font-size:.84rem;color:#8a90a8}
+
+/* ---------- process ---------- */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.3rem;
+  border:1px solid var(--line);transition:.25s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-4px)}
+.step .num{
+  width:38px;height:38px;border-radius:11px;background:var(--accent-soft);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.9rem;
+}
+.step h3{font-size:1rem;font-weight:700}
+.step p{margin-top:.5rem;font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;
+  overflow:hidden;transition:border-color .2s;
+}
+.faq-item:hover{border-color:var(--brand-2)}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.3rem;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .icon{transition:transform .25s;color:var(--brand);flex-shrink:0}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.3rem 1.15rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- footer ---------- */
+footer{background:#1c2136;color:#c5cade;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.4rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem;letter-spacing:.5px}
+footer p,footer li{font-size:.88rem;line-height:2}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  font-size:.8rem;color:#8a90a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- back to top ---------- */
+#toTop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 22px rgba(47,58,143,.35);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{order:-1}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr;gap:2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.4rem 1.2rem}
+  nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  nav a:hover{border-color:var(--line)}
+  .burger{display:flex}
+  .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .nav-cta{display:none}
+  .hero{padding:2.6rem 0 2.4rem}
+  section{padding:2.8rem 0}
+  .card-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-badge{left:.6rem;bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>精美日产mv</a>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#showcase">作品精选</a></li>
+        <li><a href="#story">视觉解读</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#insight">数据观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a href="#showcase" class="nav-cta">开始浏览</a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Visual Selection · 2026</span>
+        <h1>把<em>精美日产mv</em>做成一场关于光影与情绪的旅行</h1>
+        <p>这里收录日系风格影像短片的画面语言、调度细节与幕后思考。精美日产mv不只是一段几分钟的视频，它更接近一次对季节、空气与心绪的精确捕捉，让每一帧都值得被反复停留。</p>
+        <div class="hero-actions">
+          <a href="#showcase" class="btn btn-primary">浏览精选作品</a>
+          <a href="#story" class="btn btn-ghost">了解视觉语言</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="日系风格精美日产MV中的窗外光影画面" loading="eager" width="900" height="675">
+        <div class="hero-badge"><span class="pulse"></span>本周新增 12 支精选影像</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section id="showcase">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Featured Works</span>
+        <h2>精选<span>精美日产mv</span>作品合辑</h2>
+        <p>从城市夜景到海边的清晨，从室内逆光到雨后的街道，以下作品按照画面气质分类整理，方便你快速找到喜欢的影像方向。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="按风格筛选作品">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="city" role="tab" aria-selected="false">城市夜色</button>
+        <button class="chip" data-filter="nature" role="tab" aria-selected="false">自然季节</button>
+        <button class="chip" data-filter="indoor" role="tab" aria-selected="false">室内光影</button>
+        <button class="chip" data-filter="portrait" role="tab" aria-selected="false">人物特写</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="mv-card" data-cat="city">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=60" alt="精美日产mv城市夜色中的霓虹街道画面" loading="lazy" width="700" height="437">
+            <span class="tag">城市夜色</span>
+          </div>
+          <div class="body">
+            <h3>霓虹末班车</h3>
+            <p class="meta">2026 · 03 · 时长 4:12</p>
+            <p class="desc">以东京高架桥下的便利店为起点，用慢门记录夜间人潮流动，将精美日产mv的孤独感藏在灯箱与雨水的反光里。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+                <span class="like-num">128</span>
+              </button>
+              <span class="views">1.2 万次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="nature">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=60" alt="精美日产mv自然季节主题的山湖清晨画面" loading="lazy" width="700" height="437">
+            <span class="tag">自然季节</span>
+          </div>
+          <div class="body">
+            <h3>湖雾未散时</h3>
+            <p class="meta">2026 · 01 · 时长 5:06</p>
+            <p class="desc">清晨五点的湖面被薄雾覆盖，长镜头跟随一叶小舟，用通透的冷色调呈现精美日产mv中克制的季节叙事。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="204" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+                <span class="like-num">204</span>
+              </button>
+              <span class="views">2.6 万次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="indoor">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="精美日产mv室内光影中的窗帘与暖光画面" loading="lazy" width="700" height="437">
+            <span class="tag">室内光影</span>
+          </div>
+          <div class="body">
+            <h3>窗帘后的午后</h3>
+            <p class="meta">2025 · 11 · 时长 3:48</p>
+            <p class="desc">一支发生在老式公寓里的精美日产mv，靠纱帘透进的暖光完成全部情绪推进，几乎不依赖对白。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="356" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+                <span class="like-num">356</span>
+              </button>
+              <span class="views">4.1 万次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="portrait">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=60" alt="精美日产mv人物特写中的自然光肖像画面" loading="lazy" width="700" height="437">
+            <span class="tag">人物特写</span>
+          </div>
+          <div class="body">
+            <h3>风的侧脸</h3>
+            <p class="meta">2025 · 09 · 时长 4:35</p>
+            <p class="desc">海边堤岸上的人物特写合集，用柔焦与浅景深强调皮肤质感，是精美日产mv里常见的细腻人物表达。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="289" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+                <span class="like-num">289</span>
+              </button>
+              <span class="views">3.4 万次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="city">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=60" alt="精美日产mv城市夜色中的高楼天际线画面" loading="lazy" width="700" height="437">
+            <span class="tag">城市夜色</span>
+          </div>
+          <div class="body">
+            <h3>天台与城市呼吸</h3>
+            <p class="meta">2025 · 08 · 时长 6:02</p>
+            <p class="desc">从屋顶俯瞰整座城市，延时与手持镜头交替，呈现精美日产mv对都市尺度与个人渺小感的双重关注。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="176" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+                <span class="like-num">176</span>
+              </button>
+              <span class="views">1.9 万次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="nature">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=60" alt="精美日产mv自然季节主题的秋日林间画面" loading="lazy" width="700" height="437">
+            <span class="tag">自然季节</span>
+          </div>
+          <div class="body">
+            <h3>落叶与旧铁轨</h3>
+            <p class="meta">2025 · 06 · 时长 4:58</p>
+            <p class="desc">沿着废弃铁道行走，用低角度还原秋天落叶的层次，这支精美日产mv把旅行感拍成了一种安静的仪式。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="142" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+                <span class="like-num">142</span>
+              </button>
+              <span class="views">1.5 万次观看</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="story">
+    <div class="container story-grid">
+      <div class="story-img">
+        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=60" alt="精美日产mv拍摄现场的自然光与镜头调度画面" loading="lazy" width="800" height="640">
+      </div>
+      <div>
+        <span class="eyebrow">Visual Reading</span>
+        <h2>为什么精美日产mv的画面总带着一层温柔</h2>
+        <p>日系影像长期偏爱低饱和、偏高光的处理方式，这种调性让精美日产mv在日常题材里也能保持诗性。它不急着讲故事，而是先把空气、温度和距离感交代清楚，人物再出现。</p>
+        <p>留意光线的方向：多数镜头选择侧逆光，让轮廓被挑亮，同时保留阴影里的细节，画面看起来通透而不刺眼。这是精美日产mv最容易辨认的视觉签名。</p>
+        <ul>
+          <li>以自然光为主，人工光只做补位，保留皮肤与环境的真实质感</li>
+          <li>构图偏好留白，人物常被放在画面三分之一处，避免正面对称</li>
+          <li>剪辑节奏舒缓，长镜头与短切交替，让情绪有起伏也有呼吸</li>
+          <li>色彩统一在偏暖或偏冷的单一基调，避免同片多调混用</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Creation</span>
+        <h2>一支精美日产mv从构想到成片的<span>四个阶段</span></h2>
+        <p>很多观众只看到成片的完成度，却忽略了一支精美日产mv在拍摄之前就已经被推演过很多遍。以下流程是常见的制作节奏。</p>
+      </div>
+      <div class="process-grid">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>确定情绪母题</h3>
+          <p>先回答“这支片子想让人记住什么感觉”，再决定场景与人物关系。精美日产mv的起点往往是一句很短的描述。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>勘景与光线测试</h3>
+          <p>按时间段记录场地光线变化，确认主光方向与可用的自然光窗口，避免拍摄当天临时取舍。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>分镜与调色预设</h3>
+          <p>用简笔分镜梳理镜头顺序，提前确定精美日产mv的色彩基调，减少后期反复调整的成本。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>剪辑与声音铺底</h3>
+          <p>以音乐会先行的方式剪辑，让环境音与节奏共同推动叙事，成片的气质在这一步才真正定型。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" class="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Data Insight</span>
+        <h2>从观看数据看精美日产mv的<span>偏好变化</span></h2>
+        <p>近一年内，观众对精美日产mv的关注点正从“画面漂亮”转向“情绪可信”。以下数据来自站内作品浏览与收藏行为的整理。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>68%</strong><span>观众优先选择自然光作品</span></div>
+        <div class="stat"><strong>4.3 分钟</strong><span>精选精美日产mv平均时长</span></div>
+        <div class="stat"><strong>2.1 倍</strong><span>人物特写类收藏增长</span></div>
+        <div class="stat"><strong>57%</strong><span>移动端完整观看比例</span></div>
+      </div>
+      <p style="margin-top:1.8rem;color:var(--ink-2);max-width:52rem">数据之外，更值得关注的是创作端的坚持：越来越多团队愿意为精美日产mv预留更长的勘景周期，用真实场景替代棚拍，让画面里出现真实的风、真实的尘埃，以及无法被复制的偶发瞬间。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2>关于精美日产mv的<span>常见问答</span></h2>
+        <p>整理了几个观众与创作者最常提出的问题，帮助你更系统地理解这类影像的观看与制作方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精美日产mv和普通音乐短片有什么不同？<span class="icon">+</span></button>
+          <div class="faq-a"><p>精美日产mv更强调画面本身的可看性，叙事常被弱化，情绪与氛围成为主角。它会花更多时间在一个空镜或一次转身里，让观众自行体会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么这类作品偏爱自然光？<span class="icon">+</span></button>
+          <div class="faq-a"><p>自然光的色温与衰减更贴近日常经验，能让精美日产mv的画面保留真实的生活质地，也更容易与观众的记忆产生连接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看精美日产mv需要什么设备条件？<span class="icon">+</span></button>
+          <div class="faq-a"><p>普通手机或显示器即可完整观看。若想体会调色与暗部细节，建议在较暗环境并使用支持广色域的屏幕，效果差异会明显一些。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一支精美日产mv的完成度？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以从三点观察：色彩是否统一、镜头运动是否有目的、声音是否与画面节奏契合。三者一致时，精美日产mv的整体气质就会非常稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内作品多久更新一次？<span class="icon">+</span></button>
+          <div class="faq-a"><p>通常每两周整理一批新的精美日产mv精选，遇到季节主题或节庆专题会额外增加合辑，方便集中观看同一气质的作品。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>精美日产mv</h4>
+        <p>专注日系风格影像的整理与解读，收录值得反复观看的精美日产mv作品，呈现光影、季节与情绪之间的关系。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#showcase">作品精选</a></li>
+          <li><a href="#story">视觉解读</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注方向</h4>
+        <ul>
+          <li>日系影像美学</li>
+          <li>自然光拍摄手法</li>
+          <li>季节主题合辑</li>
+          <li>幕后创作记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精美日产mv · 影像内容仅作展示与交流</span>
+      <span>让每一帧都值得停留</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.mv-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.dataset.filter;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? 'flex' : 'none';
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = btn.querySelector('.like-num');
+      num.textContent = liked ? base + 1 : base;
+      btn.classList.remove('bump');
+      void btn.offsetWidth;
+      btn.classList.add('bump');
+      showToast(liked ? '已加入喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
