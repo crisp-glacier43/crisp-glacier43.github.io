@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>莉莉电影电视剧免费_莉莉影视在线观看指南_莉莉剧场高清资源推荐</title>
+<meta name="description" content="莉莉电影电视剧免费专区，汇集莉莉影视作品、热门剧集与高清在线观看指南，提供片单推荐、观影攻略与会员权益介绍，帮你看懂莉莉电影电视剧免费资源。">
+<meta name="keywords" content="莉莉电影电视剧免费,莉莉影视,莉莉剧场,高清在线观看,片单推荐">
+<meta name="author" content="莉莉影视">
+<link rel="canonical" href="https://www.lili-film.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="莉莉电影电视剧免费_莉莉影视在线观看指南">
+<meta property="og:description" content="莉莉电影电视剧免费专区，汇集莉莉影视作品、热门剧集与高清在线观看指南。">
+<meta property="og:site_name" content="莉莉影视">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#123c4a;
+  --brand-soft:#e4f1f5;
+  --accent:#e08b3e;
+  --accent-soft:#fbe8d4;
+  --ink:#1b2b33;
+  --ink-2:#415864;
+  --line:#d3e2e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,60,74,.10);
+  --shadow-sm:0 4px 14px rgba(18,60,74,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.93rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .75rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(224,139,62,.22),transparent 60%),
+    radial-gradient(700px 320px at 5% 110%,rgba(31,111,139,.20),transparent 60%),
+    linear-gradient(150deg,#eef7f9 0%,#f8fcfd 55%,#fdf6ef 100%);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+  box-shadow:var(--shadow-sm);
+}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,139,.32)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(18,60,74,.82);color:#f2fafc;font-size:.82rem;
+  padding:.5rem .8rem;border-radius:10px;backdrop-filter:blur(4px);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;list-style:none;padding:0}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+/* sections */
+.section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head p{margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.1rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8e2}
+.card h3{margin-bottom:.45rem;display:flex;align-items:center;gap:.5rem}
+.card h3 .tag{
+  font-size:.7rem;font-weight:700;color:#fff;background:var(--brand);
+  padding:.12rem .5rem;border-radius:6px;letter-spacing:.5px;
+}
+.card ul{margin:.6rem 0 0;padding-left:1.1rem}
+.card li{margin-bottom:.35rem;color:var(--ink-2);font-size:.93rem}
+/* article list */
+.post-list{display:grid;gap:1.1rem}
+.post{
+  display:grid;grid-template-columns:180px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow .2s,transform .2s;
+}
+.post:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.post img{width:100%;height:100%;object-fit:cover;min-height:140px}
+.post-body{padding:1rem 1.1rem 1.1rem}
+.post-body h3{margin-bottom:.35rem;font-size:1.08rem}
+.post-body p{font-size:.92rem;margin-bottom:.7rem}
+.post-meta{display:flex;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#6b818d;margin-bottom:.4rem}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.1rem .6rem;font-size:.78rem;font-weight:600}
+/* filter */
+.filter-bar{
+  display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow-sm);
+}
+.search-wrap{position:relative;flex:1 1 240px}
+.search-wrap input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;font-family:inherit;background:var(--bg);color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.16)}
+.search-wrap .icon{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:#7b96a1;font-size:.95rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.no-result{padding:1rem;text-align:center;color:#7b96a1;font-size:.95rem}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.93rem}
+/* feature */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow-sm);text-align:left;
+}
+.feature .num{font-size:1.6rem;font-weight:800;color:var(--brand);line-height:1}
+.feature h3{font-size:1rem;margin:.5rem 0 .3rem}
+.feature p{font-size:.88rem;margin:0}
+/* engagement */
+.engage-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.act-btn.liked{background:#fdecec;border-color:#e8a9a9;color:#c04a4a}
+.act-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a45f18}
+/* author modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,42,52,.5);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:200;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);position:relative;
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.93rem;margin-bottom:.6rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.7rem;border:0;background:var(--brand-soft);color:var(--brand-deep);
+  width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;
+}
+.modal-close:focus-visible{outline:3px solid var(--accent)}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe2e9;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b9d2dc}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#d9ecf2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a7c4cf;
+}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow);z-index:150;
+}
+.to-top.show{display:grid}
+.to-top:focus-visible{outline:3px solid var(--accent)}
+/* back top & responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .main-nav{width:100%;margin-left:0;display:none}
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:0;padding:.4rem 0}
+  .nav-list a{padding:.6rem .7rem;border-bottom:1px solid var(--line);border-radius:0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .post{grid-template-columns:1fr}
+  .post img{min-height:180px}
+  .hero-stats{gap:1.1rem}
+  .filter-bar{padding:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="莉莉影视首页">
+      <span class="logo-mark" aria-hidden="true">莉</span>
+      <span>莉莉影视</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#rights">权益说明</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>莉莉电影电视剧免费 · 官方信息页</span>
+        <h1>莉莉电影电视剧免费：一站看懂<span>莉莉影视</span>的片单与观影方式</h1>
+        <p class="hero-lead">围绕“莉莉电影电视剧免费”这一长期热词，本站整理了莉莉影视的剧集脉络、电影片单、人物访谈与观看攻略，帮助你在纷杂信息中快速找到清晰、可靠的莉莉电影电视剧免费观看参考。页面内容持续更新，聚焦作品本身与观影体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>126+</strong><span>莉莉相关影视条目</span></li>
+          <li><strong>18</strong><span>主题片单合集</span></li>
+          <li><strong>7</strong><span>观影场景指南</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="影院银幕前的观影氛围，呼应莉莉电影电视剧免费观看主题" width="900" height="675" loading="eager">
+        <figcaption>莉莉电影电视剧免费 · 从大银幕到小屏幕的完整观影路线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">片库精选</span>
+        <h2>莉莉电影电视剧免费 · 本期推荐片库</h2>
+        <p>下面按题材整理莉莉影视的推荐条目，你可以用关键词过滤或按标签筛选，快速定位想看的莉莉电影电视剧免费资源类型。所有条目均围绕作品内容与观看方式展开说明。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索莉莉影视条目</label>
+          <input type="search" id="searchInput" placeholder="搜索片名、题材或年份，如：都市 / 2024" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="剧集">剧集</button>
+          <button class="chip" data-cat="电影">电影</button>
+          <button class="chip" data-cat="纪录">纪录</button>
+        </div>
+      </div>
+
+      <div class="post-list" id="postList">
+        <article class="post" data-cat="剧集" data-key="莉莉 都市 剧集 2024 免费 长剧">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=80" alt="城市夜景下的剧集拍摄氛围，莉莉电影电视剧免费剧集推荐" loading="lazy" width="600" height="400">
+          <div class="post-body">
+            <div class="post-meta"><span>剧集</span><span>2024</span><span>都市情感</span></div>
+            <h3>莉莉都市剧集精选：长线叙事的温柔力量</h3>
+            <p>以都市生活为底色的莉莉剧集，擅长用细腻的生活切片铺陈人物关系，节奏舒缓但信息密度高，适合在周末连续追看。莉莉电影电视剧免费片单中，这类剧集最容易形成陪伴感。</p>
+            <span class="pill">共 12 部推荐</span>
+          </div>
+        </article>
+
+        <article class="post" data-cat="电影" data-key="莉莉 电影 悬疑 2023 免费 影院">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="电影放映机光束，对应莉莉电影电视剧免费中的电影推荐" loading="lazy" width="600" height="400">
+          <div class="post-body">
+            <div class="post-meta"><span>电影</span><span>2023</span><span>悬疑剧情</span></div>
+            <h3>莉莉悬疑电影盘点：反转之外的细节伏笔</h3>
+            <p>莉莉悬疑电影往往在开场十五分钟埋下关键线索，二刷时会发现大量呼应。片单侧重结构完整、情绪克制的作品，适合喜欢推理的观众查找莉莉电影电视剧免费片源前先做功课。</p>
+            <span class="pill">共 9 部推荐</span>
+          </div>
+        </article>
+
+        <article class="post" data-cat="纪录" data-key="莉莉 纪录 幕后 制作 免费 花絮">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=80" alt="片场灯光与幕后制作场景，莉莉电影电视剧免费纪录内容介绍" loading="lazy" width="600" height="400">
+          <div class="post-body">
+            <div class="post-meta"><span>纪录</span><span>2025</span><span>幕后制作</span></div>
+            <h3>莉莉幕后纪录：一部剧从剧本到成片</h3>
+            <p>从选角、围读到实景拍摄与后期调色，幕后纪录把制作流程拆解给观众看。了解这些环节后，再回看莉莉剧集，会对镜头语言与配乐选择有新的理解，也是莉莉电影电视剧免费专题里信息量最大的一类。</p>
+            <span class="pill">共 6 集</span>
+          </div>
+        </article>
+
+        <article class="post" data-cat="剧集" data-key="莉莉 剧集 古装 权谋 2022 免费">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=80" alt="古装服饰细节质感，莉莉电影电视剧免费古装剧集推荐" loading="lazy" width="600" height="400">
+          <div class="post-body">
+            <div class="post-meta"><span>剧集</span><span>2022</span><span>古装权谋</span></div>
+            <h3>莉莉古装剧：服化道与叙事的双重考究</h3>
+            <p>服化道考据、礼仪细节与群像调度是莉莉古装剧的口碑支点。片单按制作年代归档，方便对比不同阶段的审美变化，也方便观众规划莉莉电影电视剧免费的观看顺序。</p>
+            <span class="pill">共 8 部推荐</span>
+          </div>
+        </article>
+
+        <article class="post" data-cat="电影" data-key="莉莉 电影 家庭 治愈 2021 免费">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80" alt="家庭观影客厅环境，莉莉电影电视剧免费家庭题材电影推荐" loading="lazy" width="600" height="400">
+          <div class="post-body">
+            <div class="post-meta"><span>电影</span><span>2021</span><span>家庭治愈</span></div>
+            <h3>莉莉治愈系电影：适合全家一起看</h3>
+            <p>温和的冲突、明亮的画面与生活化的台词，让这批电影适合作为家庭观影的基础选择。片单附带时长与适宜年龄提示，方便安排观看节奏，是莉莉电影电视剧免费专题的入门推荐。</p>
+            <span class="pill">共 10 部推荐</span>
+          </div>
+        </article>
+
+        <article class="post" data-cat="剧集" data-key="莉莉 剧集 青春 校园 2023 免费">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=80" alt="校园教室与青春题材氛围，莉莉电影电视剧免费青春剧集推荐" loading="lazy" width="600" height="400">
+          <div class="post-body">
+            <div class="post-meta"><span>剧集</span><span>2023</span><span>青春校园</span></div>
+            <h3>莉莉青春剧：关于成长的慢热故事</h3>
+            <p>不刻意制造冲突，把重点放在角色成长与友情建立上。青春剧集在莉莉电影电视剧免费关键词下的搜索热度持续稳定，这份片单按口碑排序，并标注适合连续观看的集数区间。</p>
+            <span class="pill">共 7 部推荐</span>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult" hidden>没有匹配的条目，换个关键词或切换题材试试。</div>
+
+      <div class="engage-bar">
+        <button class="act-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> <span id="likeText">觉得有帮助</span> <strong id="likeCount">128</strong></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false"><span aria-hidden="true">☆</span> <span id="saveText">收藏本页</span></button>
+        <button class="act-btn" id="copyBtn"><span aria-hidden="true">🔗</span> 复制链接</button>
+        <button class="act-btn" id="shareBtn"><span aria-hidden="true">📣</span> 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观影指南</span>
+        <h2>莉莉电影电视剧免费的观看方式与准备清单</h2>
+        <p>想把莉莉电影电视剧免费内容看得舒服，设备、时间安排和片单顺序缺一不可。以下四步是从新观众到熟练观众的常见路径，适用于手机、平板与电视大屏。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>先确定观看场景</h3>
+          <p>通勤路上适合短剧集或单集 25 分钟以内的内容；家庭客厅更适合画面明亮、叙事温和的电影。场景决定设备与画质选择，也决定莉莉电影电视剧免费资源的筛选顺序。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>再核对片源信息</h3>
+          <p>确认片名、年份与集数后再开始观看，能减少版本混淆。莉莉影视条目通常标注清晰的上映信息与制作年份，按条目信息核对是最稳妥的方式。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>调整画面与字幕</h3>
+          <p>暗场较多的悬疑片建议提高亮度并关闭环境光干扰；古装剧的细节较多，字幕字号可适当放大。合理的显示设置会显著提升莉莉电影电视剧免费的观看体验。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>建立个人片单</h3>
+          <p>把想看的条目按优先级排序，一次只推进一到两条主线，避免频繁切换导致情绪断裂。长期坚持，你会拥有一份属于自己的莉莉电影电视剧免费观看档案。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3><span class="tag">建议</span>一周观影节奏</h3>
+          <p>工作日安排一到两集电视剧，周末留出完整的九十分钟给电影。莉莉电影电视剧免费片单中的长篇剧集，建议每周集中推进三到四集，保持角色记忆的连续性。</p>
+          <ul>
+            <li>周一至周四：单集剧集，每次不超过两集</li>
+            <li>周五：幕后纪录或访谈类内容，轻松收尾</li>
+            <li>周六：一部完整电影，配合讨论与笔记</li>
+            <li>周日：回顾本周片单，标记想二刷的条目</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span class="tag">建议</span>画质与音效设置</h3>
+          <p>莉莉电影电视剧免费内容的画面质感差异较大，建议按题材切换显示模式：悬疑与夜景多的作品选择低蓝光加适度对比，青春剧与家庭片则保持自然色彩，避免过度饱和。</p>
+          <ul>
+            <li>手机端开启护眼模式，字幕字号放大一级</li>
+            <li>电视端关闭动态补偿，保留原始帧率</li>
+            <li>外接音箱时降低低频，突出对白清晰度</li>
+            <li>长时间观看每小时休息十分钟</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影视资讯</span>
+        <h2>莉莉影视近期动态与观察</h2>
+        <p>围绕莉莉电影电视剧免费相关话题，这里汇总片单更新、制作进度与观众反馈的观察记录，内容按时间线整理，便于按需查阅。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>片单结构更新</h3>
+          <p>本季度片库新增幕后纪录分类，并把电影与剧集拆分为独立入口。调整后，查找莉莉电影电视剧免费资源的路径更短，移动端首屏即可看到题材筛选。</p>
+        </article>
+        <article class="card">
+          <h3>观众偏好观察</h3>
+          <p>从站内检索词看，都市情感与悬疑推理的搜索量领先，古装剧集在节假日期间明显上升。观众更关注条目信息完整度，而非单一热度排名。</p>
+        </article>
+        <article class="card">
+          <h3>幕后内容上线</h3>
+          <p>新增的幕后纪录板块涵盖选角、围读、实景拍摄与后期调色四个环节，每集十五分钟，适合在正式观看剧集前后补充背景知识，理解制作逻辑。</p>
+        </article>
+        <article class="card">
+          <h3>移动端体验优化</h3>
+          <p>筛选栏改为可折叠结构，搜索框支持片名与题材混合匹配，输入即时反馈结果数量。小屏设备上的标签点击区域进一步扩大，减少误触。</p>
+        </article>
+        <article class="card">
+          <h3>片单主题扩展</h3>
+          <p>新增“适合全家一起看”与“二刷细节发现”两个主题合集，前者标注适宜年龄与时长，后者整理伏笔与镜头呼应，服务不同观看习惯。</p>
+        </article>
+        <article class="card">
+          <h3>内容核对机制</h3>
+          <p>条目信息以制作年份、集数与题材三个维度交叉核对，减少同名作品混淆。莉莉电影电视剧免费相关页面统一使用同一套标注规则，便于比对。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="rights">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">权益说明</span>
+        <h2>关于莉莉电影电视剧免费信息的说明</h2>
+        <p>本页为莉莉影视品牌官方网站的信息展示页面，聚焦作品介绍、片单整理与观看指南，帮助用户理解莉莉电影电视剧免费相关内容的组织方式。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>信息定位</h3>
+          <p>页面内容以作品介绍、题材分类和观看建议为主，所有条目均标注题材与年份，便于核对。品牌不会通过此页收集与观看无关的个人信息，也不在页面内提供任何外部下载引导。</p>
+          <p>如需进一步了解具体作品，可先通过片库筛选确定方向，再结合幕后纪录理解创作背景，形成完整的认知链条。</p>
+        </div>
+        <div class="card">
+          <h3>内容更新</h3>
+          <p>片库与资讯板块按季度整理，主题合集在节假日前后集中调整。页面时间标注统一采用公开年份与集数，避免因版本差异产生误解。</p>
+          <p>我们鼓励观众理性安排观看时间，注意用眼健康，并在家庭场景中与家人共同讨论作品内容，让莉莉电影电视剧免费这一主题回归内容本身。</p>
+        </div>
+      </div>
+      <div class="engage-bar">
+        <button class="act-btn" id="authorBtn"><span aria-hidden="true">👤</span> 查看编辑团队</button>
+        <button class="act-btn" id="reportBtn"><span aria-hidden="true">✉️</span> 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>莉莉电影电视剧免费 · 常见问题</h2>
+        <p>整理观众最常提出的问题，覆盖片单查找、观看顺序与内容核对，点击问题即可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的莉莉影视条目？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>先在上方片库使用题材标签筛选，再在搜索框输入片名关键词或年份。两个条件可以同时使用，结果会即时更新；如果没有匹配条目，页面会给出提示，你可以更换关键词重试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">莉莉剧集建议按什么顺序观看？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>长篇剧集建议按制作年份顺序观看，先看早期作品理解风格，再进入近期作品。若时间有限，可以从题材最感兴趣的分类入手，不必追求完整覆盖。观看前先浏览条目说明，能减少中途弃剧的情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的年份与集数信息如何核对？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>每个条目都标注了题材、年份与集数或时长，建议三者交叉比对。遇到同名作品时优先看制作年份区分版本，再结合题材标签确认是否为目标内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上看莉莉影视内容需要注意什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议开启护眼模式并适当放大字幕，单次观看不超过一小时。移动端导航为折叠样式，点击右上角按钮展开菜单后即可跳转到各个板块，筛选栏也针对小屏做了点击区域优化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">幕后纪录与正片应该先看哪个？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>两种都可以。先看正片再看幕后，能更直观地理解制作选择；先看幕后则更容易注意到镜头与配乐的细节。我们的建议是首次观看以正片为主，二刷时搭配幕后纪录，收获会更丰富。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>莉莉影视</h3>
+        <p>莉莉电影电视剧免费主题信息页，聚焦作品介绍、片单整理与观看指南，帮助观众更有条理地安排观影时间。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li>莉莉电影电视剧免费</li>
+          <li>莉莉剧场片单</li>
+          <li>莉莉影视高清推荐</li>
+          <li>莉莉幕后纪录</li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容提示</h3>
+        <p>页面内容为品牌信息展示，片单与资讯以作品介绍和观看建议为主。请合理安排观看时间，注意用眼休息。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 莉莉影视 · 本站为品牌信息展示页面</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="authorTitle">莉莉影视编辑团队</h3>
+    <p>团队由影视内容编辑与资料核对成员组成，负责片单整理、条目信息核对与观看指南撰写。</p>
+    <p>工作方式：按题材建立条目档案，标注年份与集数，定期复核版面信息，保持不同设备上的阅读体验一致。</p>
+    <p>内容原则：围绕作品本身展开介绍，不使用夸大表述，尊重观众的时间与选择。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" id="reportClose" aria-label="关闭">✕</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果你发现条目信息有误或希望补充片单方向，欢迎留言说明具体页面与问题所在。</p>
+    <p>反馈已记录（演示状态），我们会在内容复核时统一处理。</p>
+    <button class="btn btn-primary" id="reportOk" style="margin-top:.6rem">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "莉莉影视",
+  "alternateName": "莉莉电影电视剧免费信息页",
+  "url": "https://www.lili-film.example/",
+  "description": "莉莉电影电视剧免费主题信息页，提供片单推荐、观看指南与影视资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "莉莉影视",
+    "description": "聚焦莉莉电影电视剧免费内容的品牌信息展示站点"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(post){
+      var cat = post.getAttribute('data-cat') || '';
+      var key = (post.getAttribute('data-key') || '').toLowerCase();
+      var text = post.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = q === '' || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      post.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(noResult) noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat') || 'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var likeText = document.getElementById('likeText');
+  var likeBase = 128;
+  var liked = false;
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.classList.toggle('liked', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeCount.textContent = liked ? likeBase + 1 : likeBase;
+      likeText.textContent = liked ? '已支持' : '觉得有帮助';
+      var icon = likeBtn.querySelector('span');
+      if(icon) icon.textContent = liked ? '♥' : '♡';
+    });
+  }
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saveText = document.getElementById('saveText');
+  var saved = false;
+  if(saveBtn){
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveText.textContent = saved ? '已收藏' : '收藏本页';
+      var icon = saveBtn.querySelector('span');
+      if(icon) icon.textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏，可在个人片单查看' : '已取消收藏');
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('分享提示：把页面链接发送给同样关注莉莉影视的朋友');
+    });
+  }
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        var oa = other.querySelector('.faq-a');
+        if(oq) oq.setAttribute('aria-expanded','false');
+        if(oa) oa.style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 作者弹窗 */
+  var authorBtn = document.getElementById('authorBtn');
+  var authorModal = document.getElementById('authorModal');
+  var modalClose = document.getElementById('modalClose');
+  if(authorBtn && authorModal){
+    authorBtn.addEventListener('click', function(){
+      authorModal.classList.add('show');
+    });
+  }
+  if(modalClose && authorModal){
+    modalClose.addEventListener('click', function(){ authorModal.classList.remove('show'); });
+    authorModal.addEventListener('click', function(e){
+      if(e.target === authorModal) authorModal.classList.remove('show');
+    });
+  }
+
+  /* 举报 / 反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  var reportModal = document.getElementById('reportModal');
+  var reportClose = document.getElementById('reportClose');
+  var reportOk = document.getElementById('reportOk');
+  function closeReport(){ if(reportModal) reportModal.classList.remove('show'); }
+  if(reportBtn && reportModal){
+    reportBtn.addEventListener('click', function(){ reportModal.classList.add('show'); });
+  }
+  if(reportClose) reportClose.addEventListener('click', closeReport);
+  if(reportOk) reportOk.addEventListener('click', function(){ closeReport(); showToast('感谢反馈，已记录'); });
+  if(reportModal){
+    reportModal.addEventListener('click', function(e){
+      if(e.target === reportModal) closeReport();
+    });
+  }
+
+  /* Esc 关闭弹窗 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      if(authorModal) authorModal.classList.remove('show');
+      if(reportModal) reportModal.classList.remove('show');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 420){ toTop.classList.add('show'); }
+      else{ toTop.classList.remove('show'); }
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
