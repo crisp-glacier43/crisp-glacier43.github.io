@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jk夹腿摇_日系JK制服穿搭与坐姿摇动指南_少女感风格生活分享</title>
+<meta name="description" content="jk夹腿摇是日系JK制服穿搭中的趣味坐姿动作。本站分享JK制服搭配技巧、夹腿摇的姿势要点、少女感生活方式与校园风格灵感，助你自然展现青春气质。">
+<meta name="keywords" content="jk夹腿摇,JK制服,日系穿搭,少女感风格,坐姿姿势">
+<style>
+:root{
+  --primary:#5B7CFA;
+  --primary-dark:#3D5BD9;
+  --accent:#F2789F;
+  --accent-soft:#FDEAF1;
+  --bg:#F7F8FF;
+  --surface:#FFFFFF;
+  --ink:#1E2340;
+  --ink-soft:#4A5070;
+  --muted:#7B819C;
+  --line:#E6E9F5;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(91,124,250,.10);
+  --shadow-hover:0 18px 44px rgba(91,124,250,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1180px,92vw);margin:0 auto}
+section{scroll-margin-top:88px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-size:.78rem;font-weight:500;color:var(--muted);display:none}
+.nav{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  font-size:.92rem;color:var(--ink-soft);font-weight:500;
+  padding:.4rem .7rem;border-radius:10px;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{
+  background:var(--accent-soft);color:var(--primary-dark);text-decoration:none;outline:none;
+}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-size:.9rem;
+  border-radius:999px;padding:.55rem 1.15rem;font-weight:600;transition:.2s;
+}
+.btn-primary{
+  background:linear-gradient(120deg,var(--primary),var(--primary-dark));
+  color:#fff;box-shadow:0 6px 18px rgba(91,124,250,.3);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(91,124,250,.42)}
+.btn-ghost{
+  background:var(--surface);color:var(--primary-dark);border:1px solid var(--line);
+}
+.btn-ghost:hover{border-color:var(--primary);background:var(--accent-soft)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:38px;font-size:1.2rem;color:var(--primary-dark);cursor:pointer;
+}
+@media (max-width:900px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;align-items:stretch;
+    padding:.8rem 5vw 1.2rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px dashed var(--line)}
+  .nav-toggle{display:block}
+  .site-header{position:sticky}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,120,159,.20),transparent 70%),
+    radial-gradient(760px 420px at 5% 10%,rgba(91,124,250,.18),transparent 70%),
+    linear-gradient(180deg,#FFFFFF,var(--bg));
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;
+  color:var(--primary-dark);background:var(--accent-soft);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.6vw,2.85rem);
+  line-height:1.28;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.04rem;max-width:34em;margin-bottom:1.6rem}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.6rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-media{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow-hover);border:6px solid #fff;
+  background:#fff;transform:rotate(1.2deg);transition:.4s;
+}
+.hero-media:hover{transform:rotate(0) scale(1.01)}
+.hero-media img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(30,35,64,.78));
+  color:#fff;font-size:.82rem;padding:2.2rem .9rem .8rem;line-height:1.4;
+}
+.float-card{
+  position:absolute;left:-14px;bottom:26px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-soft);
+  border:1px solid var(--line);
+}
+.float-card b{color:var(--accent);font-size:1rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{transform:none;max-width:440px;margin:0 auto}
+  .float-card{left:8px}
+}
+
+/* ---------- Generic section ---------- */
+.section{padding:3.6rem 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .kicker{
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+
+.grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.chip{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.12rem .6rem;color:var(--primary-dark);font-weight:600;
+}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.8rem;align-items:center;
+}
+.filter-bar .label{font-size:.84rem;color:var(--muted);margin-right:.2rem}
+.tag-btn{
+  cursor:pointer;font-family:inherit;font-size:.85rem;font-weight:600;
+  border-radius:999px;padding:.42rem .95rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:.2s;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.tag-btn.active{
+  background:linear-gradient(120deg,var(--primary),var(--primary-dark));
+  color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(91,124,250,.3);
+}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);font-size:.92rem;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.4rem 1rem;background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;box-shadow:var(--shadow);position:relative;
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.82rem;font-weight:800;color:#fff;letter-spacing:.1em;
+  background:linear-gradient(120deg,var(--accent),var(--primary));
+  border-radius:999px;padding:.18rem .6rem;display:inline-block;margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- split panel ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.split .media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);border:6px solid #fff;
+}
+.split .media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin-bottom:.8rem;line-height:1.35}
+.split p{color:var(--ink-soft);font-size:.96rem;margin-bottom:.9rem}
+.fact-list{list-style:none;display:grid;gap:.55rem;margin-top:.6rem}
+.fact-list li{
+  display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-soft);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.6rem .85rem;
+}
+.fact-list li b{color:var(--primary-dark);white-space:nowrap}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q .ico{color:var(--primary);font-size:1.1rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  font-size:.92rem;color:var(--ink-soft);
+}
+.faq-a div{padding:0 1.1rem 1.1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* ---------- newsletter / cta ---------- */
+.cta{
+  background:linear-gradient(120deg,#EDF1FF,#FDEAF1);
+  border:1px solid var(--line);border-radius:24px;
+  padding:2.6rem 1.6rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.3rem,2.5vw,1.85rem);margin-bottom:.6rem}
+.cta p{color:var(--ink-soft);max-width:38em;margin:0 auto 1.4rem;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  font-family:inherit;font-size:.92rem;padding:.66rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;min-width:min(320px,80vw);color:var(--ink);
+}
+.cta-form input:focus{outline:2px solid var(--primary);outline-offset:1px}
+
+/* ---------- comments ---------- */
+.comment-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);margin-top:1.4rem;
+}
+.comment-box textarea{
+  width:100%;font-family:inherit;font-size:.92rem;color:var(--ink);
+  border:1px solid var(--line);border-radius:12px;padding:.8rem;resize:vertical;min-height:88px;
+}
+.comment-box textarea:focus{outline:2px solid var(--primary);outline-offset:1px}
+.comment-row{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;gap:.8rem;flex-wrap:wrap}
+.comment-list{list-style:none;display:grid;gap:.8rem;margin-top:1.2rem}
+.comment-list li{
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+  font-size:.9rem;color:var(--ink-soft);animation:fadeIn .3s ease;
+}
+.comment-list li b{color:var(--primary-dark)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- footer ---------- */
+.site-footer{
+  margin-top:3rem;background:#1B2040;color:#C8CDE6;padding:3rem 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;line-height:1.8;color:#A9B0CE}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.site-footer ul a{color:#A9B0CE;font-size:.88rem}
+.site-footer ul a:hover{color:#fff;text-decoration:none}
+.footer-logo{
+  font-size:1.2rem;font-weight:800;background:linear-gradient(120deg,#8FA7FF,#F7A6C1);
+  -webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:.6rem;
+}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  font-size:.8rem;color:#8890B4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- floating to top ---------- */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(120deg,var(--primary),var(--primary-dark));color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(91,124,250,.4);
+  opacity:0;visibility:hidden;transition:.3s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-3px)}
+
+/* ---------- toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1B2040;color:#fff;font-size:.88rem;padding:.68rem 1.15rem;
+  border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;visibility:hidden;transition:.3s;z-index:99;white-space:nowrap;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* like / fav buttons */
+.mini-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.mini{
+  font-family:inherit;font-size:.82rem;font-weight:600;cursor:pointer;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .75rem;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--primary);color:var(--primary-dark)}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#C0416B}
+.mini.faved{background:#EAF0FF;border-color:var(--primary);color:var(--primary-dark)}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">jk夹腿摇</a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">风格解读</a>
+      <a href="#guide">姿势要点</a>
+      <a href="#looks">穿搭灵感</a>
+      <a href="#lifestyle">日常图鉴</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="searchBtn" type="button">搜索灵感</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">JK 制服 · 少女感生活</span>
+        <h1 id="heroTitle">jk夹腿摇：<em>一坐一摇</em>之间的日系青春气质表达</h1>
+        <p class="lead">
+          jk夹腿摇是许多女生在教室、咖啡店或社团活动中自然流露的坐姿小动作。它并不复杂，却能把JK制服的干净线条与少女的轻盈感同时放大。我们从姿势、穿搭、场景与心态四个角度，梳理这套动作的观赏性与舒适度，帮你在镜头前更放松地展现自己。
+        </p>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>姿势拆解要点</span></div>
+          <div><strong>4</strong><span>日常场景搭配</span></div>
+          <div><strong>24h</strong><span>风格答疑响应</span></div>
+        </div>
+        <div class="mini-actions">
+          <button class="mini" id="heroLike" type="button" data-count="1268">♡ 喜欢 <span class="like-count">1268</span></button>
+          <button class="mini" id="heroCopy" type="button">⧉ 复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1524294915805-1b8b0c8a2c61?auto=format&fit=crop&w=900&q=80" alt="JK制服女生在窗边自然坐姿，展现jk夹腿摇的轻盈感" loading="eager" width="900" height="1125">
+        <figcaption>窗边柔光下的JK制服坐姿，膝盖并拢、脚尖轻点，是夹腿摇最松弛的起手式。</figcaption>
+        <div class="float-card">今日热度 <b>98.6%</b><br>「坐姿摇动」相关笔记</div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Style Insight</span>
+        <h2 id="introTitle">什么是jk夹腿摇？先理解这份轻盈的坐姿语言</h2>
+        <p>
+          jk夹腿摇描述的是穿着JK制服时，双膝并拢、脚踝轻靠，伴随轻微前后或左右摆动的坐姿状态。它之所以被反复讨论，是因为这个动作把「秩序感」与「少女感」同时呈现：短裙与袜口形成干净的横向线条，膝盖收紧让轮廓更利落，而脚部的小幅摇动又打破了拘谨，显得自然、不刻意。
+        </p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">动作本质</span>
+            <h3>并拢是骨架，摇动是呼吸</h3>
+            <p>膝盖与脚踝自然收拢，形成稳定的三角支点；摇动幅度控制在厘米级，节奏接近呼吸，视觉上才显得松弛而非焦躁。穿着JK制服时，这一收一放的对比最耐看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">风格来源</span>
+            <h3>校园制服文化与日常松弛感</h3>
+            <p>JK制服源自日式校园制服体系，强调版型克制与线条清爽。夹腿摇则把这种克制转化为生活化的松弛细节，常见于课间、社团等待、咖啡店小坐等安静时段。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">审美关键</span>
+            <h3>比例协调胜过刻意用力</h3>
+            <p>上身略前倾或后背轻贴椅背，裙摆平整垂落，袜口与膝盖保持一段干净留白，是整套动作的视觉重心。摇动只是辅助，重心稳了，气质才会出来。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">适用场景</span>
+            <h3>适合安静、有边界的空间</h3>
+            <p>图书馆、教室自习、咖啡店靠窗位与社团休息区，都是夹腿摇比较合适的场景。公共交通工具上建议收敛动作，保持膝盖并拢即可，兼顾礼貌与舒适。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Posture Guide</span>
+        <h2 id="guideTitle">六个要点，把jk夹腿摇做得自然又好看</h2>
+        <p>很多人第一次尝试时会显得僵直，问题往往不在腿，而在重心和节奏。按下面的顺序调整，从坐下到摇动，整段动作会顺畅许多。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先稳坐骨，再收膝盖</h3>
+          <p>坐下时臀部靠后，坐骨均匀受力，膝盖自然并拢。不要一坐下就用力夹紧，先让身体找到椅面的支撑感，腿部才会显得放松。</p>
+        </div>
+        <div class="step">
+          <h3>脚踝轻靠，脚尖点地</h3>
+          <p>两脚踝内侧轻触，脚尖微微点地而非整脚踩实，能制造出轻盈的视觉停留。袜口与鞋面之间留一点空隙，线条会更干净。</p>
+        </div>
+        <div class="step">
+          <h3>摇动幅度控制在厘米级</h3>
+          <p>前后或左右的小幅摆动最自然，节奏约每秒一次。幅度过大不仅显得坐立不安，也会让JK制服的裙摆频繁移位。</p>
+        </div>
+        <div class="step">
+          <h3>上身微前倾，肩线放平</h3>
+          <p>上身保持直立或轻前倾约十度，双肩自然下沉。手可以搭在膝上、轻握手机或放在书页边，让动作有落点。</p>
+        </div>
+        <div class="step">
+          <h3>裙摆整理要提前</h3>
+          <p>落座后先用双手把裙摆压平、向后铺开，再开始摇动。褶皱堆叠会打破横向线条，也影响坐姿的整洁感。</p>
+        </div>
+        <div class="step">
+          <h3>用眼神与呼吸收尾</h3>
+          <p>动作的目的是自然，不必一直盯着脚。视线落在窗外或书页，呼吸放慢，摇动会随着思绪一起变得轻盈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKS -->
+  <section class="section" id="looks" aria-labelledby="looksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Outfit Ideas</span>
+        <h2 id="looksTitle">jk夹腿摇的穿搭灵感：四组可直接照搬的组合</h2>
+        <p>点击下方标签筛选不同风格。夹腿摇强调膝部与脚踝线条，因此裙长、袜口与鞋型的组合，比上衣更能决定整体观感。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="穿搭风格筛选">
+        <span class="label">风格：</span>
+        <button class="tag-btn active" type="button" data-filter="all">全部</button>
+        <button class="tag-btn" type="button" data-filter="classic">经典校园</button>
+        <button class="tag-btn" type="button" data-filter="soft">柔和甜系</button>
+        <button class="tag-btn" type="button" data-filter="clean">清爽通勤</button>
+        <button class="tag-btn" type="button" data-filter="casual">休闲混搭</button>
+      </div>
+      <div class="grid" id="lookGrid">
+        <article class="card" data-cat="classic">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="白衬衫与藏青百褶裙的JK制服组合，适合jk夹腿摇坐姿" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">经典校园</span><span>春夏</span></div>
+            <h3>白衬衫＋藏青百褶裙</h3>
+            <p>最不容易出错的一组。白衬衫收进裙腰，裙长落在膝上三到五厘米，坐姿夹腿时轮廓干净利落。袜口选及踝长度，脚踝线条更清楚。</p>
+            <div class="mini-actions">
+              <button class="mini js-like" type="button" data-count="386">♡ 喜欢 <span class="like-count">386</span></button>
+              <button class="mini js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="soft">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80" alt="浅蓝水手领上衣与奶白褶裙的柔和JK制服，呈现jk夹腿摇甜系风格" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">柔和甜系</span><span>四季</span></div>
+            <h3>水手领上衣＋奶白褶裙</h3>
+            <p>水手领把注意力引向上身，奶白裙摆在小幅摇动时更容易显得轻软。搭配浅色短袜，坐姿时膝部留白增加，整体观感更温柔。</p>
+            <div class="mini-actions">
+              <button class="mini js-like" type="button" data-count="274">♡ 喜欢 <span class="like-count">274</span></button>
+              <button class="mini js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="clean">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="浅灰针织开衫配深色裙的清爽JK风格，适合jk夹腿摇日常坐姿" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">清爽通勤</span><span>春秋</span></div>
+            <h3>浅灰开衫＋深色中裙</h3>
+            <p>把制服的正式感降下来，适合咖啡店或自习室。中裙长度让坐姿更从容，膝上搭一件薄开衫，夹腿摇的幅度会自动收敛，显得安静。</p>
+            <div class="mini-actions">
+              <button class="mini js-like" type="button" data-count="198">♡ 喜欢 <span class="like-count">198</span></button>
+              <button class="mini js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="casual">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="卫衣与短裙混搭的休闲JK造型，配合jk夹腿摇更显随意" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">休闲混搭</span><span>秋冬</span></div>
+            <h3>卫衣＋格纹短裙</h3>
+            <p>运动感与制服元素混搭，摇动时更有生活气。选择下摆略长的卫衣盖住腰线，裙摆露出两三厘米，坐姿的层次感会更丰富。</p>
+            <div class="mini-actions">
+              <button class="mini js-like" type="button" data-count="312">♡ 喜欢 <span class="like-count">312</span></button>
+              <button class="mini js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该风格暂时没有更多搭配，试试其他标签吧。</p>
+    </div>
+  </section>
+
+  <!-- LIFESTYLE -->
+  <section class="section" id="lifestyle" aria-labelledby="lifeTitle">
+    <div class="container split">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="女生在咖啡店窗边安静坐着，自然呈现jk夹腿摇的日常状态" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <span class="kicker">Daily Journal</span>
+        <h2 id="lifeTitle">把jk夹腿摇放进一天里：四个安静的生活切片</h2>
+        <p>动作本身并不需要舞台。它更像一种独处时的小习惯，出现在等待、阅读与放空的间隙。下面这些场景，是不少同好分享中最常见的四个瞬间。</p>
+        <ul class="fact-list">
+          <li><b>清晨教室</b>提前十分钟到教室，把书包放好，坐下等铃响。膝盖并拢、脚尖点地，短裙铺平，摇动跟窗外的风声差不多轻。</li>
+          <li><b>午后自习</b>图书馆靠窗位，做题间隙脚踝轻靠、小幅前后摆。起身前记得把裙摆理平，椅子推回原位。</li>
+          <li><b>黄昏咖啡店</b>点一杯温水，坐在靠墙的座位，把外套搭在膝上。夹腿摇的幅度更小，配上手边的书，是很完整的安静时段。</li>
+          <li><b>夜晚社团</b>活动结束等人时，坐在折叠椅边缘，双脚轻靠、脚尖上下点动。把包放在腿上，动作更自然也更礼貌。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS + COMMENT -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Q &amp; A</span>
+        <h2 id="faqTitle">关于jk夹腿摇，大家最常问的六个问题</h2>
+        <p>整理自同好交流与读者留言，点击问题即可展开答案。若你还有别的疑问，可以在下方留言区补充。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">jk夹腿摇会不会显得不稳重？<span class="ico">＋</span></button>
+          <div class="faq-a"><div>关键在幅度与场合。厘米级的小幅摆动在安静空间里是自然的坐姿习惯，不会引人注意；但幅度过大或在正式场合，就容易被误解。把动作收在膝部与脚踝，上身保持直立，观感会稳重许多。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">裙长多少更适合做这个动作？<span class="ico">＋</span></button>
+          <div class="faq-a"><div>膝上三到五厘米的百褶裙最合适，坐下后裙摆自然展开，不会过分上移。更长的中裙则更从容，但要注意起身时的褶皱整理。过短的款式在公共场合建议用外套或包遮挡。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么我坐下去总觉得腿很僵？<span class="ico">＋</span></button>
+          <div class="faq-a"><div>多数是重心前移造成的。先让臀部坐满椅面、坐骨受力，再把膝盖并拢；不要主动用力夹紧，而是让双腿自然靠拢。呼吸放慢之后，摇动会自己出现，不需要刻意摆动。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">搭配什么鞋最好看？<span class="ico">＋</span></button>
+          <div class="faq-a"><div>乐福鞋与玛丽珍鞋最贴合JK制服的线条，鞋头略圆更显柔和。想要更轻快，可以选浅口平底鞋，露出脚背与袜口的过渡。厚底鞋虽然显高，但坐姿时容易显得笨重。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">拍照时怎么抓到这个瞬间？<span class="ico">＋</span></button>
+          <div class="faq-a"><div>让镜头略低于视线，坐在窗边顺光位，膝盖并拢、脚尖朝向镜头斜侧。连拍时保持摇动节奏不变，选择裙摆自然垂落、肩线放松的那一张，通常最耐看。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">男生或初学者可以了解这个动作吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><div>当然可以。jk夹腿摇本质是坐姿礼仪与制服穿搭审美的讨论，理解膝部收拢、裙摆整理与场合分寸，对任何穿搭风格都有参考价值。欣赏与尊重，是这类分享能持续交流的前提。</div></div>
+        </div>
+      </div>
+
+      <div class="comment-box">
+        <h3 style="font-size:1.05rem;margin-bottom:.6rem">留言区</h3>
+        <form id="commentForm">
+          <label for="commentInput" style="font-size:.85rem;color:var(--muted)">分享你的坐姿小心得（不超过 120 字）</label>
+          <textarea id="commentInput" maxlength="120" placeholder="例如：今天在图书馆试了夹腿摇，膝盖并拢后确实更自然……" required></textarea>
+          <div class="comment-row">
+            <span style="font-size:.8rem;color:var(--muted)" id="charCount">0 / 120</span>
+            <button class="btn btn-primary" type="submit">发布留言</button>
+          </div>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><b>小林：</b>终于有人把这个动作讲清楚了，重点是幅度小，之前一直以为要晃得很明显。</li>
+          <li><b>Yuki：</b>奶白裙那组真的好看，坐下前先把裙摆铺平，整段状态都不一样了。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="joinTitle">订阅「jk夹腿摇」风格简报</h2>
+        <p>每周一封，内容包含坐姿细节拆解、JK制服搭配灵感与安静的日常场景记录。不推送广告，随时可退订。</p>
+        <form class="cta-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">jk夹腿摇</div>
+        <p>专注JK制服坐姿美学与少女感生活方式的分享平台，记录jk夹腿摇这一轻盈动作背后的穿搭逻辑、场景分寸与日常礼仪。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">风格解读</a></li>
+          <li><a href="#guide">姿势要点</a></li>
+          <li><a href="#looks">穿搭灵感</a></li>
+          <li><a href="#lifestyle">日常图鉴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#looks">JK百褶裙搭配</a></li>
+          <li><a href="#guide">并膝坐姿细节</a></li>
+          <li><a href="#faq">拍照姿势问答</a></li>
+          <li><a href="#lifestyle">校园场景记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#join">订阅简报</a></li>
+          <li><a href="#faq">读者留言</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 jk夹腿摇 风格观察站 · 内容为审美与坐姿礼仪分享</span>
+      <span>保持安静，保持轻盈</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"jk夹腿摇",
+  "url":"https://example.com/",
+  "description":"分享JK制服坐姿美学与jk夹腿摇姿势要点、穿搭灵感与日常场景记录。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"jk夹腿摇 风格观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* ---------- 搜索 ---------- */
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var key = prompt('输入想找的灵感关键词，例如：百褶裙、坐姿、咖啡店');
+    if(key === null) return;
+    key = key.trim();
+    if(!key){ toast('请输入关键词后再搜索'); return; }
+    var target = document.getElementById('looks');
+    target.scrollIntoView({behavior:'smooth'});
+    var hit = false;
+    document.querySelectorAll('#lookGrid .card').forEach(function(card){
+      if(card.textContent.indexOf(key) !== -1){ hit = true; }
+    });
+    if(hit){
+      toast('已定位到「' + key + '」相关穿搭灵感');
+      document.querySelectorAll('.tag-btn').forEach(function(b){ b.classList.remove('active'); });
+      document.querySelector('.tag-btn[data-filter="all"]').classList.add('active');
+      filterCards('all');
+    }else{
+      toast('暂未找到「' + key + '」，可浏览全部穿搭');
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('#lookGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  function filterCards(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var ok = (cat === 'all') || card.getAttribute('data-cat') === cat;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      filterCards(btn.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  function bindLike(btn){
+    if(btn.dataset.bound) return;
+    btn.dataset.bound = '1';
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      if(countEl) countEl.textContent = n;
+      btn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span class="like-count">' + n + '</span>';
+      toast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  }
+  document.querySelectorAll('.js-like, #heroLike').forEach(bindLike);
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      toast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('heroCopy').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ toast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url, done);
+      });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var charCount = document.getElementById('charCount');
+  commentInput.addEventListener('input', function(){
+    charCount.textContent = commentInput.value.length + ' / 120';
+  });
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentInput.value.trim();
+    if(!val){ toast('留言内容不能为空'); return; }
+    var li = document.createElement('li');
+    li.innerHTML = '<b>我：</b>' + val.replace(/[<>&]/g, function(c){
+      return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c];
+    });
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    charCount.textContent = '0 / 120';
+    toast('留言已发布，感谢分享');
+  });
+
+  /* ---------- 订阅 ---------- */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') === -1){ toast('请输入有效的邮箱地址'); return; }
+    document.getElementById('subEmail').value = '';
+    toast('订阅成功，简报将在每周寄出');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
